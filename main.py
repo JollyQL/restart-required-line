@@ -1,4 +1,8 @@
-"""Write the honest restart-required popup line to /output/entry.txt."""
+"""Write the honest restart-required popup line to /output/entry.txt.
+
+The joke: 'Remind me later' was never a choice, only a countdown
+that ends at the worst possible moment.
+"""
 
 import os
 
